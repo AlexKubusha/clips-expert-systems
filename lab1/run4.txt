@@ -1,0 +1,4 @@
+(clear)
+(load "C:/Users/lenovo/Documents/lab1/task4.clp")
+(reset)
+(facts)

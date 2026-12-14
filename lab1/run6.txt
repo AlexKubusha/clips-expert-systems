@@ -1,0 +1,8 @@
+(clear)
+(load "C:/Users/lenovo/Documents/lab1/task4b.clp")
+(load "C:/Users/lenovo/Documents/lab1/find_men.clp")
+(load "C:/Users/lenovo/Documents/lab1/find_women.clp")
+(load "C:/Users/lenovo/Documents/lab1/find_name.clp")
+(load "C:/Users/lenovo/Documents/lab1/find_age.clp")
+(reset)
+(run)

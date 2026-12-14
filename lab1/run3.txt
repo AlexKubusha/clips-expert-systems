@@ -1,0 +1,7 @@
+(clear)
+(load "C:/Users/lenovo/Documents/lab1/task3.clp")
+(watch rules)
+(watch activations)
+(reset)
+(run)
+(unwatch all)
