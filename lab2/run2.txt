@@ -1,0 +1,5 @@
+(clear)
+(load "C:/Users/lenovo/Documents/lab2/sparse.clp")
+(reset)
+(facts)
+(run)

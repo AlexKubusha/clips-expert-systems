@@ -1,0 +1,5 @@
+(unwatch all)
+(clear)
+(load "C:/Users/lenovo/Documents/lab2/task1.clp")
+(reset)
+(facts)
