@@ -1,0 +1,5 @@
+(unwatch all)
+(clear)
+(load "C:/Users/lenovo/Documents/lab3/family.clp")
+(reset)
+(run)
